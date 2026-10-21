@@ -1,0 +1,26 @@
+AccessModifierOffset: -4
+AlignAfterOpenBracket: true
+AlignConsecutiveDeclarations: true
+AlignOperands: true
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: true
+AllowShortLoopsOnASingleLine: true
+BasedOnStyle: LLVM
+BreakBeforeBraces: Attach   # means { stays on same line
+ColumnLimit: 0
+ContinuationIndentWidth: 4
+Cpp11BracedListStyle: false
+IncludeBlocks: Preserve
+IndentCaseLabels: true
+IndentWidth: 4
+NamespaceIndentation: All
+PointerAlignment: Left
+SortIncludes: false
+SpaceAfterCStyleCast: true
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+TabWidth: 4
+UseTab: ForIndentation
+EmptyLineBeforeAccessModifier: Always
+EmptyLineAfterAccessModifier: Always

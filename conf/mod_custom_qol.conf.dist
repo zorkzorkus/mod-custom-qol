@@ -1,0 +1,21 @@
+[worldserver]
+
+########################################
+# mod-custom-qol
+########################################
+
+# CustomQol.Teleport.Enable
+#     Teaches players Teleport: <city> spells for their own faction. Removes mana and reagent cost on the server side.
+#     The client still requires a Rune of Teleportation, but never consumes it.
+#     Disabling this option does not remove the spells from the player.
+#     Default: 1 - Enabled
+#              0 - Disabled
+
+CustomQol.Teleport.Enable = 1
+
+# CustomQol.DualSpecPower.Enable
+#     Upon swapping to dual spec restore the power (mana, energy, rage) to the same percentage it was before.
+#     Default: 1 - Enabled
+#              0 - Disabled
+
+CustomQol.DualSpecPower.Enable = 1
