@@ -19,3 +19,58 @@ CustomQol.Teleport.Enable = 1
 #              0 - Disabled
 
 CustomQol.DualSpecPower.Enable = 1
+
+########################################
+# Out of combat regeneration
+#
+# Restores a percentage of maximum health and mana per second, on top of
+# normal regeneration, food and drinks.
+#
+# The bonus is added to the game's own regeneration, so it looks the same:
+# mana flows continuously, health comes with the regular 2 second tick.
+# The mana regeneration on the character sheet includes the bonus while it is active.
+#
+# There are two sets of the same five settings:
+#     World        - everywhere outside of battlegrounds and arenas
+#     Battleground - inside battlegrounds
+#
+# All values can be changed while the server is running with ".reload config".
+########################################
+
+# CustomQol.OutOfCombatRegen.ArenaIsBattleground
+#     Default: 0 - No extra regeneration in arenas
+#              1 - Arenas use the Battleground settings
+
+CustomQol.OutOfCombatRegen.ArenaIsBattleground = 0
+
+# CustomQol.OutOfCombatRegen.<Set>.OnlyWhileEating
+#     0 - Regeneration runs whenever the player is out of combat
+#     1 - Regeneration runs only while the player is eating or drinking (any food or drink)
+#
+# CustomQol.OutOfCombatRegen.<Set>.Delay
+#     Seconds before regeneration starts. Decimals are allowed.
+#     With OnlyWhileEating = 0 this counts from the moment combat ends.
+#     With OnlyWhileEating = 1 this counts from the moment the player starts to eat or drink.
+#     Standing up, taking damage or entering combat starts the count again.
+#
+# CustomQol.OutOfCombatRegen.<Set>.Pets
+#     1 - The player's pet regenerates health at the same rate, while the pet is out of combat
+#     0 - Pets get nothing
+#
+# CustomQol.OutOfCombatRegen.<Set>.ManaPctPerSecond
+# CustomQol.OutOfCombatRegen.<Set>.HealthPctPerSecond
+#     Percent of the maximum restored per second. Decimals are allowed.
+#     3.33 fills an empty bar in about 30 seconds, 5 in 20 seconds.
+#     0 - Disabled
+
+CustomQol.OutOfCombatRegen.World.Delay = 0
+CustomQol.OutOfCombatRegen.World.Pets = 1
+CustomQol.OutOfCombatRegen.World.OnlyWhileEating = 0
+CustomQol.OutOfCombatRegen.World.ManaPctPerSecond = 3.33
+CustomQol.OutOfCombatRegen.World.HealthPctPerSecond = 3.33
+
+CustomQol.OutOfCombatRegen.Battleground.Delay = 5
+CustomQol.OutOfCombatRegen.Battleground.Pets = 1
+CustomQol.OutOfCombatRegen.Battleground.OnlyWhileEating = 1
+CustomQol.OutOfCombatRegen.Battleground.ManaPctPerSecond = 5
+CustomQol.OutOfCombatRegen.Battleground.HealthPctPerSecond = 5
